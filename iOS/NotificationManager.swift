@@ -11,7 +11,7 @@ class NotificationManager {
         }
     }
     
-    func scheduleAlarm(at date: Date, title: String = "PulseWake Alarm", body: String = "Time to wake up!") {
+    func scheduleAlarm(at date: Date, title: String = "GetUpBPM Alarm", body: String = "Time to wake up!") {
         let content = UNMutableNotificationContent()
         content.title = title
         content.body = body
@@ -20,7 +20,7 @@ class NotificationManager {
         let triggerDate = Calendar.current.dateComponents([.hour, .minute], from: date)
         let trigger = UNCalendarNotificationTrigger(dateMatching: triggerDate, repeats: false)
         
-        let request = UNNotificationRequest(identifier: "PulseWakeAlarm", content: content, trigger: trigger)
+        let request = UNNotificationRequest(identifier: "GetUpBPMAlarm", content: content, trigger: trigger)
         
         UNUserNotificationCenter.current().add(request) { error in
             if let error = error {

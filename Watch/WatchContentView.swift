@@ -7,7 +7,7 @@ struct WatchContentView: View {
     var body: some View {
         NavigationView {
             VStack {
-                Text("PulseWake")
+                Text("GetUpBPM")
                     .font(.headline)
                 
                 if connectivityManager.settings.isEnabled {

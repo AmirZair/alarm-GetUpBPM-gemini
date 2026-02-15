@@ -48,7 +48,7 @@ struct ContentView: View {
                     }
                 }
             }
-            .navigationTitle("PulseWake")
+            .navigationTitle("GetUpBPM")
             .onAppear {
                 healthKitManager.requestAuthorization()
             }

@@ -1,6 +1,6 @@
-# PulseWake
+# GetUpBPM
 
-PulseWake is a prototype iOS + watchOS application that implements a heart-rate gated alarm system. The alarm continues to ring until the user's heart rate exceeds a computed or manual baseline, ensuring the user is physically awake and active.
+GetUpBPM is a prototype iOS + watchOS application that implements a heart-rate gated alarm system. The alarm continues to ring until the user's heart rate exceeds a computed or manual baseline, ensuring the user is physically awake and active.
 
 ## Features
 
